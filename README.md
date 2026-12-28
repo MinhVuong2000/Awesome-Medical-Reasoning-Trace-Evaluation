@@ -46,7 +46,14 @@ We organize evaluators along a single axis, the **anchor** of the judgement: wha
 If you find this repository useful, please cite our survey:
 
 ```bibtex
-
+@misc{2612.healthcare-llm-reasoning-trace-evaluation,
+      title={What the Trace Leaves Out: A Survey of LLM Reasoning Trace Evaluation in Healthcare},
+      author={Minh-Vuong Nguyen and Fatemeh Shiri and Zhuang Li and Karin Verspoor},
+      year={2026},
+      publisher={alphaXiv},
+      doi={10.83249/zf58-ar90},
+      url={https://www.alphaxiv.org/abs/2612.healthcare-llm-reasoning-trace-evaluation},
+}
 ```
 
 ## Table of Contents
