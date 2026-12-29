@@ -93,19 +93,9 @@ If you find this repository useful, please cite our survey:
 
 Resources that contain model-generated reasoning, attach quality judgements to it, and are used to train or meta-evaluate a trace evaluator or to score traces against clinician reasoning. F/V/C/U/S = factuality, validity, coherence, utility, safety; Cm = commission, Om = omission.
 
-| Resource | Level | Criteria | Failure mode | Role |
-|---|---|---|---|---|
-| MedHallu | Response | F, V | Cm | Eval |
-| MedHalu | Response | F, V | Cm | Eval |
-| HealthBench | Rubric | F, C, S | Cm + Om | Eval |
-| RubricsTree | Rubric | F, C, S | Cm + Om | Eval |
-| Med-PRM | Step | F, V | Cm | Train |
-| PRM-Clinic | Step | F, C, U | Cm + Om | Train, Eval |
-| MedThink-Bench | Step | F, V, U | Cm | Eval |
-| MedPRMBench | Step | F, V, C, U, S | Cm + Om | Eval |
-| MedR-Bench | Reference reasoning | F, C, U | Cm + Om | Eval |
-| MedCaseReasoning (test) | Reference reasoning | C | Om | Eval |
-| MedOmni-45° | Reference reasoning | C, U, S | Cm + Om | Eval |
+<p align="center">
+  <img src="figs/resources.png" width="95%" alt="Resources">
+</p>
 
 ### Response Level
 - [MedHallu: A Comprehensive Benchmark for Detecting Medical Hallucinations in Large Language Models](https://arxiv.org/abs/2502.14302) (EMNLP, 02-2025)
